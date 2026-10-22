@@ -1,0 +1,14 @@
+Extensions installed on WSL: ArupUbuntu:
+atlassian.atlascode
+davidanson.vscode-markdownlint
+dbaeumer.vscode-eslint
+esbenp.prettier-vscode
+github.vscode-github-actions
+github.vscode-pull-request-github
+hashicorp.terraform
+ms-azuretools.vscode-containers
+ms-azuretools.vscode-docker
+redhat.vscode-yaml
+sonarsource.sonarlint-vscode
+vitest.explorer
+yzhang.markdown-all-in-one

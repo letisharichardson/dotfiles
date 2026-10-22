@@ -1,0 +1,17 @@
+# Refresh on a Mac with: brew bundle dump --describe --file=Brewfile.macos
+# Optional VS Code app:
+# cask "visual-studio-code"
+
+tap "atlassian/acli", trusted: true
+
+brew "awscli"
+brew "gh"
+brew "git"
+brew "gitleaks"
+brew "jq"
+brew "nvm"
+brew "pnpm"
+brew "stow"
+brew "tfenv"
+brew "zsh-autosuggestions"
+brew "atlassian/acli/acli"

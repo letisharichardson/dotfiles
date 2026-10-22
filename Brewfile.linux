@@ -1,0 +1,20 @@
+# Curated Linux/WSL CLI tools (edit after --full-brew-dump if needed)
+tap "atlassian/acli", trusted: true
+
+brew "awscli"
+brew "codecov-cli"
+brew "dotnet"
+brew "dvm"
+brew "gh"
+brew "git"
+brew "gitleaks"
+brew "jq"
+brew "nvm"
+brew "pandoc"
+brew "pnpm"
+brew "stow"
+brew "tfenv"
+brew "zsh-autosuggestions"
+brew "atlassian/acli/acli"
+
+cask "sonarqube-cli"

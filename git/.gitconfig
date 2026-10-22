@@ -1,0 +1,8 @@
+[user]
+	name = YOUR NAME
+	email = you@example.com
+
+[include]
+	path = ~/.gitconfig.local
+
+# Optional: commit aliases from oh-my-zsh style — customize in ~/.gitconfig.local

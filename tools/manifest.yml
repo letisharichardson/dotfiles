@@ -1,0 +1,5 @@
+# Non-Homebrew CLI tools under ~/tools (manual or custom install)
+codeql: manual
+flux: manual
+helm: manual
+trivy: manual
